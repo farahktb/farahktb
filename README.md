@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/26158543/README.md)
+
 # 🌟 About Me 🌟
 
 ### 👩‍💻 Data Science Engineer | Python | Machine Learning | Data Analysis | Software Development

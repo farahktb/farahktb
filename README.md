@@ -1,84 +1,86 @@
+## 🌟 About Me 🌟
 
-# 🌟 About Me 🌟
+#### 👩‍💻 Data Engineer | Cloud & Data Engineering | Python | ML
 
-### 👩‍💻 Data Science Engineer | Python | Machine Learning | Data Analysis | Software Development
+I'm **Farah Khattabi**, a Data Engineer focused on building data-driven systems, automated pipelines, and intelligent applications that transform raw data into reliable and actionable insights.
 
-Hi there! I'm **Farah Khattabi**, a Data Science Engineer specialized in transforming complex data into meaningful insights and building intelligent, scalable systems.
-
-My work spans machine learning, data analysis, and software engineering — integrating cutting-edge technologies to deliver solutions that create real-world impact.
-
----
-
-## 💡 Technical Expertise
-
-✔ **Data Science & Machine Learning**: Hands-on experience in customer segmentation, cybersecurity data visualization, and predictive modeling — Python, Pandas, NumPy, Scikit-learn, Matplotlib
-
-✔ **Software Engineering**: Full application development with JavaFX and MySQL, clean OOP architecture, RESTful concepts across Python, Java, and JavaScript
-
-✔ **Data Engineering**: Big Data workflows, Jupyter-based pipelines, and large-scale data preprocessing and analysis
-
-✔ **Systems & Infrastructure**: Git version control, Linux environments, end-to-end data-driven application development
+My work combines data engineering, cloud technologies, machine learning, and software development to create end-to-end solutions for real-world problems. I'm particularly interested in scalable data workflows, data quality, and integrating analytics and ML into practical applications.
 
 ---
 
-## 🔍 Project Highlights
+### 💡 Technical Expertise
 
-➤ Designed and implemented a **Customer Segmentation Analysis** system — applying clustering and ML techniques to extract actionable business insights from real-world datasets
+✔ **Data Engineering**: Building ETL pipelines, data ingestion, cleaning, validation, quality gates, and dataset versioning using Python, Git, and DVC.
 
-➤ Built a **Cybersecurity Attack Visualization** tool — transforming raw security event data into clear, actionable visual intelligence
+✔ **Cloud & Data Platforms**: Developing expertise in cloud-based data engineering, scalable data processing, cloud infrastructure, and modern data platforms.
 
-➤ Engineered a **Student Management System** — a production-ready JavaFX desktop application with MySQL backend for real-time record management
+✔ **Machine Learning & AI**: Developing classification and predictive models using Python and Scikit-learn, with a focus on model evaluation and real-world data challenges.
 
-➤ Developed **Big Data processing pipelines** — hands-on with distributed data architectures and large-scale engineering workflows
+✔ **Software & Full-Stack Development**: Building data-driven applications and APIs using Python, Java Spring Boot, React, Laravel, and Streamlit.
 
-➤ Exploring **Blockchain & decentralized systems** through the datacoin project — applying software engineering principles beyond traditional domains
+✔ **Data Visualization**: Creating interactive dashboards that transform complex datasets into clear and actionable insights.
 
 ---
 
-## 🎯 Delivering Impact Through Data & Engineering
+### 🔍 Project Highlights
 
-My expertise connects data science and software engineering — building systems that go beyond analysis into production-ready, impactful solutions. With a foundation in ML and a focus on scalable engineering, I deliver work aligned with real technical and business objectives.
+➤ **FraudGuard AI** — Built an end-to-end fraud detection system combining a NumPy perceptron, Scikit-learn pipeline, and an interactive Streamlit application for real-time prediction.
+
+➤ **SportFlow** — Engineered an automated sports data pipeline that ingests, cleans, and validates datasets through quality gates, with Git and DVC for data versioning and predictive analysis.
+
+➤ **CommodyMA** — Developed a full-stack commodity market intelligence platform for Moroccan procurement, connecting global market events with local price intelligence through dashboards, vessel tracking, and supplier data.
+
+➤ **DataCoin** — Built a real-time cryptocurrency analytics platform using Java Spring Boot and the CoinGecko API to collect, process, store, and visualize market data.
+
+➤ **Cybersecurity Attack Visualization** — Developed a Python application to analyze and visualize simulated cybersecurity attack data using Pandas, Matplotlib, and Seaborn.
+
+➤ **Customer Segmentation Analysis** — Applied clustering and ML techniques to extract actionable business insights from real-world datasets.
+
+
+---
+
+### 🎯 Delivering Impact Through Data & Engineering
+
+Focused on Data Engineering, Cloud, and AI, with a goal of building scalable, reliable data systems that turn data into real-world impact.
 
 🌐 *Let's Connect and Build Together!*
 
 ---
 
-## 🌐 Socials
+### 🌐 Socials
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/farah-khattabi/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?logo=vercel&logoColor=white)](https://farah-khattabi.vercel.app/)
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@farah-khattabi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/farah-khattabi)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://khattabi-farah.vercel.app/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@farah-khattabi)
 
 ---
 
-## 💻 Tech Stack
+### 💻 Tech Stack
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![SQL](https://img.shields.io/badge/SQL-%2300f.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white)
-![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-EA2D2E?style=for-the-badge&logo=java&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ---
 
-## 📊 GitHub Stats
+### 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=farahktb&theme=dark&hide_border=false&include_all_commits=true&count_private=false)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=farahktb&theme=dark&hide_border=false)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=farahktb&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
----
+![Farah's GitHub stats](https://github-readme-stats.vercel.app/api?username=farahktb&show_icons=true&theme=radical&hide_border=true)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=farahktb&theme=radical&hide_border=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=farahktb&layout=compact&theme=radical&hide_border=true)
 
 ⭐️ *"Building technology that transforms data into knowledge — and knowledge into impact."*

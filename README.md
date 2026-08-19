@@ -77,10 +77,5 @@ Focused on Data Engineering, Cloud, and AI, with a goal of building scalable, re
 
 ---
 
-### 📊 GitHub Stats
-
-![Farah's GitHub stats](https://github-readme-stats.vercel.app/api?username=farahktb&show_icons=true&theme=radical&hide_border=true)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=farahktb&theme=radical&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=farahktb&layout=compact&theme=radical&hide_border=true)
 
 ⭐️ *"Building technology that transforms data into knowledge — and knowledge into impact."*
